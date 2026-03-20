@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Mehta Doshi & Co. | CA Parth Mehta & CA Smeet Doshi</title>
+<meta name="description" content="Learn about Mehta Doshi & Co. — a Mumbai-based CA firm led by CA Parth Mehta and CA Smeet Doshi. 4+ years of CA experience across Manufacturing, IT, SaaS, Real Estate and Cost Plus services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<style>
+:root{--navy:#0A1F44;--nmd:#1A3A6E;--blue:#1B4FD8;--blueh:#1540B5;--bluel:#EBF1FD;--gold:#C9983A;--green:#10B981;--text:#1E293B;--mut:#5A6B82;--bdr:#DDE5F0;--w:#fff;--off:#F7F9FC;--sm:0 1px 4px rgba(10,31,68,.07);--md:0 4px 24px rgba(10,31,68,.10);--lg:0 12px 48px rgba(10,31,68,.14);--r:12px;--rs:8px;--tr:.25s ease;--mw:1200px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--text);background:var(--w);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
+.ctr{max-width:var(--mw);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{font-family:'DM Serif Display',serif;color:var(--navy);line-height:1.12;font-weight:400}
+.slbl{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.slbl::before{content:'';display:block;width:20px;height:2px;background:var(--blue)}
+.slbl.c{justify-content:center}.slbl.c::before{display:none}
+.stitle{font-size:clamp(28px,3.8vw,48px);margin-bottom:16px}
+.ssub{font-size:16px;color:var(--mut);max-width:580px;line-height:1.75}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:6px;font-family:'Manrope',sans-serif;font-size:14px;font-weight:700;cursor:pointer;border:none;transition:var(--tr)}
+.btnp{background:var(--blue);color:#fff}.btnp:hover{background:var(--blueh);transform:translateY(-1px);box-shadow:0 6px 20px rgba(27,79,216,.3)}
+.btnow{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.4)}.btnow:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.btnw{background:#fff;color:var(--navy)}.btnw:hover{background:var(--bluel);color:var(--blue)}
+/* NAV */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:#fff;border-bottom:1px solid var(--bdr);transition:box-shadow var(--tr)}.navbar.sc{box-shadow:var(--md)}
+.nbi{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo .lm{font-family:'DM Serif Display',serif;font-size:19px;color:var(--navy);line-height:1}
+.logo .ls{font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.nvl{display:flex;align-items:center;gap:4px;list-style:none}
+.nvl a{padding:8px 13px;font-size:13.5px;font-weight:600;color:var(--text);border-radius:6px;transition:var(--tr)}.nvl a:hover,.nvl a.act{color:var(--blue);background:var(--bluel)}
+.nvdd{position:relative}.nvdd>a{display:flex;align-items:center;gap:4px}
+.ddm{display:none;position:absolute;top:calc(100%+8px);left:0;background:#fff;border:1px solid var(--bdr);border-radius:var(--rs);box-shadow:var(--lg);min-width:220px;padding:8px;z-index:100}
+.nvdd:hover .ddm{display:block}.ddm a{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:6px;font-size:13px;color:var(--text)}.ddm a:hover{background:var(--bluel);color:var(--blue)}.ddm a i{width:15px;color:var(--blue)}
+.nr{display:flex;align-items:center;gap:12px}
+.nph{font-size:12.5px;font-weight:700;color:var(--mut);display:flex;align-items:center;gap:5px}.nph i{color:var(--blue)}
+.ntog{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}.ntog span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px}
+.mmenu{display:none;position:fixed;top:72px;left:0;right:0;bottom:0;background:#fff;z-index:999;padding:24px;overflow-y:auto}.mmenu.open{display:block}
+.mmenu a{display:block;padding:13px 0;border-bottom:1px solid var(--bdr);font-size:15px;font-weight:600}
+/* HERO */
+.hero{padding-top:72px;background:linear-gradient(135deg,#0A1F44 0%,#1A3A6E 60%,#1B4FD8 100%);position:relative;overflow:hidden;padding-bottom:96px}
+.hpat{position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(27,79,216,.2),transparent 55%)}
+.hwav{position:absolute;bottom:-2px;left:0;right:0}
+.hbc{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,.5);padding-top:36px;margin-bottom:20px}
+.hbc a{color:rgba(255,255,255,.5)}.hbc i{font-size:10px}
+/* SECTIONS */
+section{padding:88px 0}section.bgl{background:var(--off)}
+/* STORY */
+.stor-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.stor-vis{background:linear-gradient(135deg,var(--navy),var(--nmd));border-radius:var(--r);padding:44px;position:relative;overflow:hidden;min-height:400px;display:flex;flex-direction:column;justify-content:flex-end}
+.stor-vis::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23fff' fill-opacity='0.03'%3E%3Cpath d='M20 0L40 20L20 40L0 20z'/%3E%3C/g%3E%3C/svg%3E")}
+.stor-vis-bg{position:absolute;top:30px;left:50%;transform:translateX(-50%);font-size:120px;color:rgba(255,255,255,.05)}
+.sv-stat{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;position:relative;z-index:1}
+.svs{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:var(--rs);padding:16px 20px}
+.svs-n{font-family:'DM Serif Display',serif;font-size:32px;color:#fff;line-height:1}.svs-n span{color:var(--gold)}
+.svs-l{font-size:11.5px;color:rgba(255,255,255,.55);margin-top:3px;font-weight:600}
+/* PARTNERS */
+.parg{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.par-card{background:#fff;border:1.5px solid var(--bdr);border-radius:var(--r);overflow:hidden;transition:var(--tr)}
+.par-card:hover{box-shadow:var(--lg);transform:translateY(-4px)}
+.par-head{background:linear-gradient(135deg,var(--navy),var(--nmd));padding:36px;display:flex;align-items:center;gap:20px}
+.par-avatar{width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:28px;color:#fff;flex-shrink:0;border:3px solid rgba(255,255,255,.2)}
+.par-head-info .pn{font-family:'DM Serif Display',serif;font-size:22px;color:#fff}
+.par-head-info .pt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.par-head-info .pq{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:6px}
+.par-body{padding:28px}
+.par-body p{font-size:13.5px;color:var(--mut);line-height:1.75;margin-bottom:18px}
+.par-exp{display:flex;flex-wrap:wrap;gap:8px}
+.exp-tag{background:var(--bluel);color:var(--blue);font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:6px}
+.par-soc{display:flex;gap:8px;margin-top:18px}
+.par-soc a{width:32px;height:32px;background:var(--off);border-radius:7px;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px;transition:var(--tr)}.par-soc a:hover{background:var(--blue);color:#fff}
+/* VALUES */
+.valg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.val{background:#fff;border:1.5px solid var(--bdr);border-radius:var(--r);padding:28px;text-align:center;transition:var(--tr)}
+.val:hover{border-color:var(--blue);box-shadow:var(--md);transform:translateY(-4px)}
+.val-ic{width:56px;height:56px;background:linear-gradient(135deg,var(--blue),var(--nmd));border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;margin:0 auto 16px}
+.val h3{font-size:17px;margin-bottom:8px}.val p{font-size:13px;color:var(--mut);line-height:1.68}
+/* WHY CHOOSE */
+.wcg{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.wc-list{display:flex;flex-direction:column;gap:16px}
+.wc-item{display:flex;gap:14px;padding:18px 20px;background:#fff;border:1.5px solid var(--bdr);border-radius:var(--rs);transition:var(--tr)}
+.wc-item:hover{border-color:var(--blue);background:var(--bluel)}
+.wc-ic{width:40px;height:40px;background:var(--bluel);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--blue);flex-shrink:0;margin-top:2px}
+.wc-item h4{font-size:14.5px;margin-bottom:4px;font-family:'Manrope',sans-serif;font-weight:700}
+.wc-item p{font-size:13px;color:var(--mut);line-height:1.6}
+.wc-vis{background:linear-gradient(135deg,var(--navy),var(--nmd));border-radius:var(--r);padding:40px;position:relative;overflow:hidden}
+.wc-vis::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23fff' fill-opacity='0.03'%3E%3Cpath d='M20 0L40 20L20 40L0 20z'/%3E%3C/g%3E%3C/svg%3E")}
+.wc-q{position:relative;z-index:1}
+.wc-q-text{font-family:'DM Serif Display',serif;font-size:22px;color:#fff;line-height:1.4;margin-bottom:18px}
+.wc-q-text em{color:var(--gold);font-style:italic}
+.wc-attr{font-size:13px;color:rgba(255,255,255,.55)}
+/* INDUSTRIES */
+.indg2{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:40px}
+.ic2{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--bdr);border-radius:100px;padding:10px 20px;font-size:14px;font-weight:600;transition:var(--tr)}
+.ic2 i{color:var(--blue)}.ic2:hover{border-color:var(--blue);color:var(--blue);background:var(--bluel)}
+/* CTA */
+.ctab{background:linear-gradient(135deg,var(--navy) 0%,var(--nmd) 50%,var(--blue) 100%);border-radius:20px;padding:62px;text-align:center;position:relative;overflow:hidden}
+.ctab::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,rgba(255,255,255,.05),transparent 60%)}
+.ctab h2{color:#fff;font-size:clamp(24px,3.5vw,42px);margin-bottom:13px;position:relative}
+.ctab p{color:rgba(255,255,255,.72);font-size:16px;max-width:480px;margin:0 auto 30px;position:relative;line-height:1.72}
+.ctab-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+/* FOOTER */
+.ft{background:#040E22;color:rgba(255,255,255,.68);padding:80px 0 0}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:44px;padding-bottom:52px;border-bottom:1px solid rgba(255,255,255,.07)}
+.fb .fm{font-family:'DM Serif Display',serif;font-size:21px;color:#fff}.fb .fs{font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:2px}
+.fb p{font-size:13px;line-height:1.72;margin:13px 0 20px}
+.fsoc{display:flex;gap:8px}.fsoc a{width:34px;height:34px;background:rgba(255,255,255,.07);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;transition:var(--tr)}.fsoc a:hover{background:var(--blue)}
+.fc h4{font-family:'Manrope',sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.fl{list-style:none;display:flex;flex-direction:column;gap:8px}.fl a{font-size:13px;color:rgba(255,255,255,.52);transition:var(--tr)}.fl a:hover{color:#fff;padding-left:4px}
+.fci{display:flex;gap:11px;margin-bottom:13px}.fci i{color:var(--gold);margin-top:3px;font-size:12px;width:14px;flex-shrink:0}.fci span{font-size:13px;color:rgba(255,255,255,.62);line-height:1.55}
+.fbot{padding:20px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}.fbot p{font-size:12px;color:rgba(255,255,255,.32)}
+@media(max-width:1024px){.stor-g,.wcg,.parg{grid-template-columns:1fr}.valg{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.nvl,.nph{display:none}.ntog{display:flex}.valg{grid-template-columns:1fr}.ctab{padding:38px 22px}.fg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<!-- NAV -->
+<nav class="navbar" id="nb"><div class="ctr"><div class="nbi">
+  <a href="index.html" class="logo"><div class="lm">Mehta Doshi &amp; Co.</div><div class="ls">Chartered Accountants</div></a>
+  <ul class="nvl">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="act">About Us</a></li>
+    <li class="nvdd"><a href="#">Services <i class="fas fa-chevron-down" style="font-size:9px"></i></a>
+      <div class="ddm">
+        <a href="virtual-cfo.html"><i class="fas fa-chart-line"></i> Virtual CFO Services</a>
+        <a href="#"><i class="fas fa-rocket"></i> Startup Advisory</a>
+        <a href="#"><i class="fas fa-book-open"></i> Corporate Accounting</a>
+        <a href="#"><i class="fas fa-hand-holding-usd"></i> Fund Raising</a>
+        <a href="#"><i class="fas fa-shield-alt"></i> Assurance &amp; Taxation</a>
+        <a href="#"><i class="fas fa-file-signature"></i> Statutory Filings</a>
+      </div>
+    </li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nr">
+    <span class="nph"><i class="fas fa-phone"></i> +91 99300 43868</span>
+    <a href="contact.html" class="btn btnp" style="padding:9px 18px;font-size:13px">Book a Consultation</a>
+  </div>
+  <button class="ntog" id="ntog"><span></span><span></span><span></span></button>
+</div></div></nav>
+<div class="mmenu" id="mm">
+  <a href="index.html">Home</a><a href="about.html">About Us</a>
+  <a href="virtual-cfo.html">Virtual CFO Services</a><a href="contact.html">Contact</a>
+  <div style="margin-top:20px"><a href="contact.html" class="btn btnp" style="width:100%;justify-content:center">Book Free Consultation</a></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hpat"></div>
+<div class="ctr" data-aos="fade-up">
+  <div class="hbc"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span style="color:rgba(255,255,255,.85)">About Us</span></div>
+  <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 16px;border-radius:100px;font-size:12px;color:rgba(255,255,255,.85);margin-bottom:20px">
+    <i class="fas fa-star" style="color:var(--gold)"></i><span style="color:var(--gold);font-weight:700">Established 2023</span>&nbsp;·&nbsp;Mumbai&nbsp;·&nbsp;CA-Led Firm
+  </div>
+  <h1 style="color:#fff;font-size:clamp(34px,5vw,62px);max-width:700px;line-height:1.07;margin-bottom:20px">Young Firm. <em style="color:var(--gold);font-style:italic">Experienced Minds.</em></h1>
+  <p style="font-size:16.5px;color:rgba(255,255,255,.72);max-width:580px;line-height:1.75;margin-bottom:36px">Mehta Doshi &amp; Co. is a dynamic, technology-forward CA firm built by two driven professionals who believe that quality financial advice shouldn't be the exclusive privilege of large corporations.</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a href="virtual-cfo.html" class="btn btnw"><i class="fas fa-chart-line"></i> Our Services</a>
+    <a href="contact.html" class="btn btnow">Talk to a Partner <i class="fas fa-arrow-right"></i></a>
+  </div>
+</div>
+<svg class="hwav" viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 60L1440 60L1440 20C1200 60 960 0 720 20C480 40 240 0 0 20L0 60Z" fill="white"/></svg>
+</section>
+
+<!-- OUR STORY -->
+<section><div class="ctr">
+  <div class="stor-g">
+    <div data-aos="fade-right">
+      <div class="slbl">Our Story</div>
+      <h2 class="stitle">Built on a Belief That Businesses Deserve Better</h2>
+      <p style="color:var(--mut);line-height:1.78;margin-bottom:14px">Mehta Doshi &amp; Co. was founded in 2023 in Mumbai by <strong style="color:var(--navy)">CA Parth Mehta</strong> and <strong style="color:var(--navy)">CA Smeet Doshi</strong> — two Chartered Accountants who saw a clear gap in the market: growing startups and SMEs needed strategic financial guidance, but most CA firms were either too large and impersonal, or too small and compliance-only.</p>
+      <p style="color:var(--mut);line-height:1.78;margin-bottom:14px">We set out to build something different — a firm that combines the strategic thinking of a large advisory house with the personal attention and responsiveness of a boutique practice. Where clients always deal directly with qualified CAs. Where proactive advice is the norm, not the exception.</p>
+      <p style="color:var(--mut);line-height:1.78;margin-bottom:24px">Based in Mulund, Mumbai, and serving clients across India, we've built our practice across Manufacturing, IT, Real Estate, SaaS, and Cost Plus Service sectors — bringing deep, sector-specific expertise to every engagement.</p>
+      <div style="background:var(--bluel);border-radius:var(--r);padding:22px 26px;display:flex;gap:12px">
+        <i class="fas fa-quote-left" style="color:var(--blue);font-size:20px;flex-shrink:0;margin-top:4px"></i>
+        <div><p style="font-size:15px;color:var(--navy);line-height:1.68;font-style:italic">"We bring a fresh approach to professional services. Our clients get direct access to CA-qualified partners — not junior associates — on every matter."</p><p style="font-size:12.5px;font-weight:700;color:var(--mut);margin-top:8px">— CA Parth Mehta &amp; CA Smeet Doshi, Founding Partners</p></div>
+      </div>
+    </div>
+    <div data-aos="fade-left">
+      <div class="stor-vis">
+        <div class="stor-vis-bg"><i class="fas fa-balance-scale"></i></div>
+        <div class="sv-stat">
+          <div class="svs"><div class="svs-n">2023</div><div class="svs-l">Year Founded</div></div>
+          <div class="svs"><div class="svs-n">5<span>+</span></div><div class="svs-l">Industries Served</div></div>
+          <div class="svs"><div class="svs-n">4<span>+</span></div><div class="svs-l">Yrs CA Experience</div></div>
+          <div class="svs"><div class="svs-n">2</div><div class="svs-l">CA Partners</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- MEET THE PARTNERS -->
+<section class="bgl"><div class="ctr">
+  <div style="text-align:center;margin-bottom:44px" data-aos="fade-up">
+    <div class="slbl c">The Team</div>
+    <h2 class="stitle">Meet Our Founding Partners</h2>
+    <p class="ssub" style="margin:0 auto">Two qualified CAs. Decades of combined expertise. One shared commitment to your financial success.</p>
+  </div>
+  <div class="parg">
+    <div class="par-card" data-aos="fade-up" data-aos-delay="0">
+      <div class="par-head">
+        <div class="par-avatar">PM</div>
+        <div class="par-head-info">
+          <div class="pn">CA Parth Mehta</div>
+          <div class="pt">Co-Founder &amp; Partner</div>
+          <div class="pq">B.Com | Chartered Accountant</div>
+        </div>
+      </div>
+      <div class="par-body">
+        <p>CA Parth Mehta is a qualified Chartered Accountant with 4+ years of post-qualification experience. His practice spans Virtual CFO engagements, financial planning &amp; analysis, tax advisory, and strategic business consulting for startups and SMEs.</p>
+        <p>With a hands-on approach to client relationships, Parth is known for making complex financial matters accessible to founders and business owners — translating numbers into clear, actionable decisions.</p>
+        <div class="par-exp">
+          <span class="exp-tag">Virtual CFO</span>
+          <span class="exp-tag">FP&amp;A</span>
+          <span class="exp-tag">Tax Advisory</span>
+          <span class="exp-tag">SaaS Finance</span>
+          <span class="exp-tag">Fundraise Support</span>
+        </div>
+        <div class="par-soc">
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:team@mehtadoshi.co.in"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="par-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="par-head">
+        <div class="par-avatar">SD</div>
+        <div class="par-head-info">
+          <div class="pn">CA Smeet Doshi</div>
+          <div class="pt">Co-Founder &amp; Partner</div>
+          <div class="pq">B.Com | Chartered Accountant</div>
+        </div>
+      </div>
+      <div class="par-body">
+        <p>CA Smeet Doshi brings 4+ years of post-qualification experience with deep expertise in accounting oversight, statutory compliance, assurance, and financial reporting. He leads MDC's compliance and assurance practice.</p>
+        <p>Smeet's strength lies in building robust financial processes and internal controls — ensuring clients have reliable, audit-ready books and full statutory compliance at all times, so there are never any unpleasant surprises.</p>
+        <div class="par-exp">
+          <span class="exp-tag">Accounting</span>
+          <span class="exp-tag">Assurance</span>
+          <span class="exp-tag">GST &amp; TDS</span>
+          <span class="exp-tag">Manufacturing Finance</span>
+          <span class="exp-tag">Real Estate</span>
+        </div>
+        <div class="par-soc">
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:team@mehtadoshi.co.in"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- CORE VALUES -->
+<section><div class="ctr">
+  <div style="text-align:center;margin-bottom:44px" data-aos="fade-up">
+    <div class="slbl c">What We Stand For</div>
+    <h2 class="stitle">Our Core Values</h2>
+    <p class="ssub" style="margin:0 auto">These are not just words on a wall — they are the principles that govern every client engagement at MDC.</p>
+  </div>
+  <div class="valg">
+    <div class="val" data-aos="fade-up" data-aos-delay="0"><div class="val-ic"><i class="fas fa-handshake"></i></div><h3>Trust</h3><p>We build long-term client relationships grounded in complete transparency. You always know what we're doing and why — no hidden agendas, ever.</p></div>
+    <div class="val" data-aos="fade-up" data-aos-delay="60"><div class="val-ic"><i class="fas fa-balance-scale"></i></div><h3>Integrity</h3><p>We maintain the highest ethical standards in all our work. We will never recommend something that isn't in your best interest — even if it costs us the engagement.</p></div>
+    <div class="val" data-aos="fade-up" data-aos-delay="120"><div class="val-ic"><i class="fas fa-user-check"></i></div><h3>Client Focus</h3><p>Your goals are our goals. We take the time to deeply understand your business, your challenges, and your aspirations before prescribing any solution.</p></div>
+    <div class="val" data-aos="fade-up" data-aos-delay="180"><div class="val-ic"><i class="fas fa-globe"></i></div><h3>Social Responsibility</h3><p>We believe in using our expertise to create value not just for our clients, but for the communities and ecosystems our clients operate in.</p></div>
+  </div>
+</div></section>
+
+<!-- WHY CHOOSE MDC -->
+<section class="bgl"><div class="ctr">
+  <div class="wcg">
+    <div data-aos="fade-right">
+      <div class="slbl">Why Choose MDC</div>
+      <h2 class="stitle">The MDC Difference — What Sets Us Apart</h2>
+      <div class="wc-list">
+        <div class="wc-item"><div class="wc-ic"><i class="fas fa-user-tie"></i></div><div><h4>Direct Partner Access, Always</h4><p>Every client works directly with CA Parth Mehta and CA Smeet Doshi. No handoffs to juniors. No broken telephone. Senior CA attention on everything.</p></div></div>
+        <div class="wc-item"><div class="wc-ic"><i class="fas fa-bolt"></i></div><div><h4>Speed &amp; Responsiveness</h4><p>Our lean, focused team means faster decisions, quicker turnarounds, and the kind of responsiveness that large firms structurally cannot offer.</p></div></div>
+        <div class="wc-item"><div class="wc-ic"><i class="fas fa-laptop-code"></i></div><div><h4>Technology-First Approach</h4><p>We automate the routine so our team focuses on insights and strategy. Real-time dashboards, cloud collaboration, and modern finance tools are standard.</p></div></div>
+        <div class="wc-item"><div class="wc-ic"><i class="fas fa-lightbulb"></i></div><div><h4>Proactive, Not Reactive</h4><p>We bring opportunities and risks to your attention before they become urgent. Financial advisory that anticipates, not just responds.</p></div></div>
+      </div>
+    </div>
+    <div data-aos="fade-left">
+      <div class="wc-vis">
+        <div style="position:relative;z-index:1">
+          <div style="font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:28px">The MDC Promise</div>
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas fa-check" style="color:var(--gold)"></i></div>
+              <p style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.6">Monthly MIS delivered by the 7th of every month — without fail</p>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas fa-check" style="color:var(--gold)"></i></div>
+              <p style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.6">Zero missed compliance deadlines — ever</p>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas fa-check" style="color:var(--gold)"></i></div>
+              <p style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.6">24-hour response guarantee on all queries</p>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas fa-check" style="color:var(--gold)"></i></div>
+              <p style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.6">Proactive financial insights every single month — not just when you ask</p>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:32px;height:32px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas fa-check" style="color:var(--gold)"></i></div>
+              <p style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.6">Complete documentation handover on any transition — your data is always yours</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- INDUSTRIES -->
+<section style="text-align:center"><div class="ctr">
+  <div data-aos="fade-up">
+    <div class="slbl c">Our Expertise</div>
+    <h2 class="stitle">Industries We Work With</h2>
+    <p class="ssub" style="margin:0 auto">Deep, hands-on experience across the sectors that drive India's growth economy.</p>
+  </div>
+  <div class="indg2" data-aos="fade-up" data-aos-delay="80">
+    <div class="ic2"><i class="fas fa-cogs"></i> Manufacturing</div>
+    <div class="ic2"><i class="fas fa-laptop"></i> Information Technology</div>
+    <div class="ic2"><i class="fas fa-cloud"></i> SaaS &amp; Tech Startups</div>
+    <div class="ic2"><i class="fas fa-building"></i> Real Estate</div>
+    <div class="ic2"><i class="fas fa-concierge-bell"></i> Cost Plus Services</div>
+    <div class="ic2"><i class="fas fa-rocket"></i> Early-Stage Startups</div>
+    <div class="ic2"><i class="fas fa-store"></i> SMEs &amp; MSMEs</div>
+    <div class="ic2"><i class="fas fa-chart-bar"></i> Promoter-Led Businesses</div>
+  </div>
+</div></section>
+
+<!-- CTA -->
+<section style="padding-top:0"><div class="ctr">
+  <div class="ctab" data-aos="fade-up">
+    <h2>Ready to Work With a CA Firm That Truly Gets Your Business?</h2>
+    <p>Book a free 30-minute conversation with CA Parth Mehta or CA Smeet Doshi — and see the MDC difference for yourself.</p>
+    <div class="ctab-btns">
+      <a href="contact.html" class="btn btnw"><i class="fas fa-calendar-check"></i> Book Free Consultation</a>
+      <a href="virtual-cfo.html" class="btn btnow">Explore Virtual CFO <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- FOOTER -->
+<footer class="ft"><div class="ctr">
+  <div class="fg">
+    <div class="fb"><div class="fm">Mehta Doshi &amp; Co.</div><div class="fs">Chartered Accountants</div>
+      <p>A Mumbai-based CA firm offering Virtual CFO Services, Startup Advisory, Tax &amp; Compliance, and Financial Planning for ambitious startups and growing SMEs across India.</p>
+      <div class="fsoc"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="mailto:team@mehtadoshi.co.in"><i class="fas fa-envelope"></i></a></div>
+    </div>
+    <div class="fc"><h4>Quick Links</h4><ul class="fl"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="virtual-cfo.html">Virtual CFO Services</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div class="fc"><h4>Services</h4><ul class="fl"><li><a href="virtual-cfo.html">Virtual CFO</a></li><li><a href="#">Startup Advisory</a></li><li><a href="#">Corporate Accounting</a></li><li><a href="#">Fund Raising</a></li><li><a href="#">Assurance &amp; Taxation</a></li><li><a href="#">Statutory Filings</a></li></ul></div>
+    <div class="fc"><h4>Get in Touch</h4>
+      <div class="fci"><i class="fas fa-map-marker-alt"></i><span>F-71 Saidham Arcade, PK Road, Mulund (W), Mumbai – 400080</span></div>
+      <div class="fci"><i class="fas fa-phone"></i><span>+91 9930043868 / +91 9870422958</span></div>
+      <div class="fci"><i class="fas fa-envelope"></i><span>team@mehtadoshi.co.in</span></div>
+      <div class="fci"><i class="fas fa-clock"></i><span>Mon – Sat: 9:00 AM – 7:00 PM</span></div>
+    </div>
+  </div>
+  <div class="fbot">
+    <p>© 2024 Mehta Doshi &amp; Co., Chartered Accountants. All Rights Reserved.</p>
+    <div style="display:flex;gap:14px;font-size:12px"><a href="#" style="color:rgba(255,255,255,.32)">Privacy Policy</a><a href="#" style="color:rgba(255,255,255,.32)">Terms of Use</a></div>
+  </div>
+</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+AOS.init({duration:700,once:true,offset:50});
+window.addEventListener('scroll',()=>document.getElementById('nb').classList.toggle('sc',window.scrollY>10));
+document.getElementById('ntog').addEventListener('click',()=>document.getElementById('mm').classList.toggle('open'));
+</script>
+</body>
+</html>
